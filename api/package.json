@@ -10,7 +10,21 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "directus": "^11.1.0",
-    "sqlite3": "^5.1.4"
+    "directus": "^12.8.0",
+    "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "@hono/node-server": "^2.2.0",
+    "@opentelemetry/core": "^2.12.2",
+    "axios": "^1.23.0",
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.28",
+    "mysql2": "^3.27.0",
+    "papaparse": "^5.7.2",
+    "sanitize-html": "^2.19.0",
+    "semver@^7": "^7.8.6",
+    "tar": "^8.2.3",
+    "uuid@<11.1.1": "^11.1.1",
+    "ws@^8": "^8.23.4",
+    "zod": "^4.6.7"
   }
 }
